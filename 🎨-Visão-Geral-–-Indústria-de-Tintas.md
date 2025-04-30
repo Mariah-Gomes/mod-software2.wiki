@@ -17,7 +17,5 @@ Modelagem de um sistema de controle para uma linha de produção de tintas, com 
 - [Relatórios e Considerações](./Relatorios)
 
 ## 👥 Equipe
-\begin{itemize}
-  \item \href{https://github.com/Mariah-Gomes}{\textbf{Mariah Gomes}}
-  \item \href{https://github.com/iagorosa28}{\textbf{Iago Rosa}}
-\end{itemize}
+- [**Mariah Gomes**](https://github.com/Mariah-Gomes)
+- [**Iago Rosa**](https://github.com/iagorosa28)

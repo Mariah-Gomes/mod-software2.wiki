@@ -1,13 +1,12 @@
-# 🎨 Projeto de Modelagem de Software – Indústria de Tintas
-
 ## 🧾 Descrição Geral
 Modelagem de um sistema de controle para uma linha de produção de tintas, com foco em automação, segurança e monitoramento da linha industrial.
 
-## 👥 Equipe
-- Iago Rosa – RA: 22.224.027-7
-- Mariah Gomes – RA: 22.224.026-9
+## 📌 Status e Contexto
+> Status do projeto: Em andamento  
+> Este projeto nos foi proposto no 6º semestre na disciplina de Modelagem de Software Orientado a Objetos  
+> Escrevemos esse projeto juntos durante as aulas
 
-## 📌 Conteúdo da Wiki
+## 📚 Conteúdo da Wiki
 - [Descrição do Problema](./Descricao-do-Problema)
 - [Diagrama de Casos de Uso](./Caso-de-Uso)
 - [Diagrama de Classes](./Diagrama-de-Classes)
@@ -16,3 +15,9 @@ Modelagem de um sistema de controle para uma linha de produção de tintas, com 
 - [Diagrama de Componentes](./Diagrama-de-Componentes)
 - [Diagrama de Implantação](./Diagrama-de-Implantacao)
 - [Relatórios e Considerações](./Relatorios)
+
+## 👥 Equipe
+\begin{itemize}
+  \item \href{https://github.com/Mariah-Gomes}{\textbf{Mariah Gomes}}
+  \item \href{https://github.com/iagorosa28}{\textbf{Iago Rosa}}
+\end{itemize}

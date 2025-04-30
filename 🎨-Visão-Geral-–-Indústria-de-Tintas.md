@@ -1,5 +1,5 @@
 ## 🧾 Descrição Geral
-Modelagem de um sistema de controle para uma linha de produção de tintas, com foco em automação, segurança e monitoramento da linha industrial.
+Nosso problema envolve uma grande empresa química que iniciou um processo de atualização em seus sistemas. Fomos contratados para modelar o software de controle de uma das linhas de produção da indústria de tintas. Nosso foco será a automação, segurança e monitoramento da linha industrial.
 
 ## 📌 Status e Contexto
 > Status do projeto: Em andamento  

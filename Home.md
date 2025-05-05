@@ -7,15 +7,15 @@ Nosso problema envolve uma grande empresa química que iniciou um processo de at
 > Escrevemos esse projeto juntos durante as aulas
 
 ## 📚 Conteúdo da Wiki
-- [Descrição do Problema](./Descricao-do-Problema)
-- [Diagrama de Casos de Uso](./Caso-de-Uso)
-- [Diagrama de Classes](./Diagrama-de-Classes)
-- [Diagrama de Sequência](./Diagrama-de-Sequencia)
-- [Diagrama de Estados](./Diagrama-de-Estados)
-- [Diagrama de Componentes](./Diagrama-de-Componentes)
-- [Diagrama de Implantação](./Diagrama-de-Implantacao)
-- [Relatórios e Considerações](./Relatorios)
+- [1. Descrição do Problema](./Descricao-do-Problema)
+- [2. Diagrama de Casos de Uso](./Caso-de-Uso)
+- [3. Diagrama de Classes](./Diagrama-de-Classes)
+- [4. Diagrama de Sequência](./Diagrama-de-Sequencia)
+- [5. Diagrama de Estados](./Diagrama-de-Estados)
+- [6. Diagrama de Componentes](./Diagrama-de-Componentes)
+- [7. Diagrama de Implantação](./Diagrama-de-Implantacao)
+- [8. Relatórios e Considerações](./Relatorios)
 
 ## 👥 Equipe
-- [**Mariah Gomes**](https://github.com/Mariah-Gomes)
 - [**Iago Rosa**](https://github.com/iagorosa28)
+- [**Mariah Gomes**](https://github.com/Mariah-Gomes)

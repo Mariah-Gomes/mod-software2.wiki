@@ -12,9 +12,10 @@ Nosso problema envolve uma grande empresa química que iniciou um processo de at
 - [3. Diagrama de Classes](./3.-Diagrama-de-Classes)
 - [4. Diagrama de Sequência](./4.-Diagrama-de-Sequência)
 - [5. Diagrama de Estados](./5.-Diagrama-de-Estados)
-- [6. Diagrama de Componentes](./6.-Diagrama-de-Componentes)
-- [7. Diagrama de Implantação](./7.-Diagrama-de-Implantação)
-- [8. Relatórios e Considerações](./8.-Relatórios-e-Considerações)
+- [6. Diagrama de Atividades](./6.-Diagrama-de-Atividades)
+- [7. Diagrama de Componentes](./7.-Diagrama-de-Componentes)
+- [8. Diagrama de Implantação](./8.-Diagrama-de-Implantação)
+- [9. Relatórios e Considerações](./9.-Relatórios-e-Considerações)
 
 ## 👥 Equipe
 - [**Iago Rosa**](https://github.com/iagorosa28)
